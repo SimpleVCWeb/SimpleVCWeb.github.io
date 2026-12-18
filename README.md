@@ -16,6 +16,8 @@ canonical GitHub Pages site, keeping path, query and hash unchanged.
 | `404.html` | Redirect for unknown paths (GitHub Pages fallback) — must stay identical to `index.html` |
 | `app/index.html` | Redirect for `/app` — required so the path returns HTTP 200 instead of 404 |
 | `docs/index.html` | Redirect for `/docs` — required so the path returns HTTP 200 instead of 404 |
+| `docs/{release,privacy,compatibility}.html` | German release, privacy and compatibility redirects with HTTP 200 |
+| `docs/en/{release,privacy,compatibility}.html` | English release, privacy and compatibility redirects with HTTP 200 |
 | `tools/index.html` | Redirect for `/tools` — required so the path returns HTTP 200 instead of 404 |
 | `.nojekyll` | Disables Jekyll processing |
 | `.github/workflows/pages.yml` | Deploys the repository with GitHub Actions Pages |
